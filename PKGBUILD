@@ -1,4 +1,4 @@
-# Maintainer: Steve Sklar <sklarsa@gmail.com>
+# Maintainer: Steve Wart <steve.wart@gmail.com>
 # based on https://aur.archlinux.org/packages/brother-mfc-l2713dw/
 pkgname="brother-mfc-l2400dw"
 pkgver="4.1.0"
@@ -11,14 +11,14 @@ depends=("cups")
 depends_x86_64=("lib32-glibc")
 install="$pkgname.install"
 source=(
-  "https://download.brother.com/welcome/dlf105969/hll2460dwpdrv-$pkgver-$pkgrel.i386.rpm"
+ "https://download.brother.com/welcome/dlf105946/hll2400dpdrv-4.1.0-1.i386.rpm" 
 )
 md5sums=(
-	"0e42304efafea5fa0deaa64a6291d7a4"
+	"a7d404694afbd221e54e4a1b15131e5c"
 )
 
 package() {
-	_model="HLL2460DW"
+	_model="HLL2400D"
   # using /usr/share instead of /opt
   mkdir -p "$pkgdir/usr/share"
   cp -R "$srcdir/opt/brother" "$pkgdir/usr/share"
@@ -39,5 +39,4 @@ package() {
   # a couple architecture-specific symlinks
   ln -s "/usr/share/brother/Printers/$_model/lpd/$CARCH/brprintconflsr3" "$pkgdir/usr/share/brother/Printers/$_model/lpd/"
   ln -s "/usr/share/brother/Printers/$_model/lpd/$CARCH/rawtobr3" "$pkgdir/usr/share/brother/Printers/$_model/lpd/"
-
 }
