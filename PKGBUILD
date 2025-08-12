@@ -11,7 +11,7 @@ depends=("cups")
 depends_x86_64=("lib32-glibc")
 install="$pkgname.install"
 source=(
- "https://download.brother.com/welcome/dlf105946/hll2400dpdrv-4.1.0-1.i386.rpm" 
+ "https://download.brother.com/welcome/dlf105946/hll2400dpdrv-$pkgver-$pkgrel.i386.rpm" 
 )
 md5sums=(
 	"a7d404694afbd221e54e4a1b15131e5c"
